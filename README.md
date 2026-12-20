@@ -1,6 +1,6 @@
 # Emmanuel Asante — Personal portfolio
 
-This is my personal portfolio. I'm Emmanuel "Manny" Asante, a solutions engineer with a background in cloud infrastructure, network automation and software development. The site brings together my professional experience, engineering case studies, personal projects and technical writing in one place.
+This is my personal portfolio. I'm Manny, an engineer with a background in cloud infrastructure, network automation and software development. The site brings together my professional experience, engineering case studies, personal projects and technical writing in one place.
 
 - [LinkedIn](https://linkedin.com/in/mannyasante)
 - [GitHub](https://github.com/MannyE)
