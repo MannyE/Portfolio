@@ -1,0 +1,103 @@
+/* Impact panel: metric typography is intentionally isolated from caption text.
+   This also keeps the count-up animation visually identical to the static state. */
+.hero-aside {
+  display: block;
+  container-type: inline-size;
+  padding: clamp(22px, 3vw, 32px);
+  border-radius: 27px;
+}
+.hero-aside h2 {
+  margin: 0 0 18px;
+}
+.hero-aside .metric-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+}
+.hero-aside .hero-stat {
+  position: relative;
+  min-height: 0;
+  border: 0;
+  padding: 19px 16px 21px 0;
+  gap: 10px;
+  align-items: flex-start;
+}
+.hero-aside .hero-stat:nth-child(2n) {
+  border-left: 1px solid #dcead333;
+  padding: 19px 0 21px 20px;
+}
+.hero-aside .hero-stat:nth-child(n + 3) {
+  border-top: 1px solid #dcead333;
+}
+.hero-aside .metric-value {
+  display: block;
+  font-family: var(--display);
+  font-size: clamp(29px, 4.4vw, 56px);
+  font-size: clamp(29px, 11.9cqw, 56px);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.055em;
+  color: #fff2d9;
+  max-width: 100%;
+  white-space: nowrap;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.hero-aside .metric-label {
+  display: block;
+  font-family: var(--sans);
+  font-size: 13px;
+  line-height: 1.48;
+  color: #d7e4d6;
+  max-width: 23ch;
+}
+.hero-aside .impact-caption {
+  margin-top: 3px;
+  padding-top: 18px;
+  border-top: 1px solid #dcead333;
+}
+.motion-sr-only {
+  position: absolute !important;
+  inset: auto !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+@media (max-width: 520px) {
+  .hero-aside {
+    padding: 22px 19px 20px;
+    border-radius: 24px;
+  }
+  .hero-aside h2 {
+    margin-bottom: 13px;
+  }
+  .hero-aside .hero-stat {
+    padding: 16px 12px 18px 0;
+    gap: 8px;
+  }
+  .hero-aside .hero-stat:nth-child(2n) {
+    padding: 16px 0 18px 14px;
+  }
+  .hero-aside .metric-label {
+    font-size: 12px;
+  }
+  .hero-aside .impact-caption {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    padding-top: 15px;
+  }
+}
+@media (max-width: 350px) {
+  .hero-aside .metric-value {
+    font-size: 27px;
+  }
+  .hero-aside .impact-caption {
+    flex-wrap: wrap;
+  }
+}
